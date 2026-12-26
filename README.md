@@ -83,6 +83,20 @@ permanenta, för alla synliga utfallet. Förhandstitt/test: dragningen
 `nyLottning()` och sändningsmaskineriet ligger i `app.js`
 (`setupLottsandning`).
 
+## Kusinbussen 2027 (🚌)
+
+`2027/` ligger på **kusinsemestern.se/2027**: släkten kryssar i vilka veckor
+sommaren 2027 som passar (grönt, gult eller rött, vecka 22 till 35), och gängen
+kliver på bussen när de har svarat på allt.
+
+- Mappen är färdigbyggd och ändras inte för hand. Källkoden ligger i
+  Higgsfieldprojektet `kusinsemestern-2027` och byggs med
+  `bun run build:statisk`. Innehållet i `dist-statisk` kopieras hit.
+- Svaren sparas i projektets databas via
+  `https://kusinsemestern-2027.higgsfield.app/api/svar`. Samma sida finns även
+  på den adressen, med samma svar.
+- Ansiktena hämtas ur `img/ansikten/`, så byt inte namn på dem.
+
 ## Släktkontrollen (🛂)
 
 Första besöket i en ny webbläsare möts av gränskontrollen: tre slumpade
@@ -236,6 +250,7 @@ branchen.
 | `danskskolan.html` | Jojjes danskskola med slang, beat och eksamen |
 | `korsika.html` | Drömsidan inför Korsika 2027 |
 | `lottningen.html` | Den högtidliga matlagslottningen |
+| `2027/` | Kusinbussen: veckoväljaren inför sommaren 2027 |
 | `larv/` | Demonstranternas danska plakatrop (ElevenLabs) |
 | `manifest.webmanifest` | Appmanifestet: namn, ikoner, färger, genvägar |
 | `sw.js` | Service workern: installerbarhet och offline-läge |
